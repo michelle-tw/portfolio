@@ -2,175 +2,124 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Michelle (Hoa) Tran — Resume</title>
 <style>
-  @page{size:A4;margin:0}
+  @page{size:A4;margin:14mm 16mm}
   *{margin:0;padding:0;box-sizing:border-box}
-  :root{--ink:#1c1b19;--soft:#55514b;--gold:#b08d4f;--line:#e3dccf;--cream:#f7f4ee}
-  body{font-family:'Inter',sans-serif;color:var(--ink);font-weight:300;line-height:1.5;
-    width:210mm;min-height:297mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .serif{font-family:'Cormorant Garamond',serif}
-
-  .head{padding:4mm 14mm 3mm;border-bottom:1px solid var(--line);position:relative}
-  .head .eyebrow{font-size:8pt;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:4px}
-  .head h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:27pt;line-height:.95;letter-spacing:.4px}
-  .head h1 .zh{font-size:.45em;color:var(--soft);letter-spacing:4px;margin-left:14px}
-  .head .role{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:11.5pt;color:var(--soft);margin-top:4px}
-  .contact{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px;font-size:8.3pt;color:var(--soft)}
-  .contact span b{color:var(--gold);font-weight:600;margin-right:4px}
-
-  .body{display:grid;grid-template-columns:60mm 1fr;align-items:stretch}
-  .side{background:var(--cream);padding:5mm 8mm 4mm 14mm}
-  .main{padding:5mm 14mm 4mm 8mm}
-
-  h2{font-family:'Inter',sans-serif;font-size:8.2pt;letter-spacing:2.2px;text-transform:uppercase;font-weight:600;
-    color:var(--ink);margin:0 0 5px;display:flex;align-items:center;gap:8px}
-  h2::before{content:"";width:15px;height:1.5px;background:var(--gold);flex:none}
-  .blk{margin-bottom:3mm}
-  .side .blk{margin-bottom:1mm}
-
-  .summary{font-size:8.7pt;color:var(--soft);line-height:1.45}
-  .summary strong{color:var(--ink);font-weight:500}
-
-  .job{margin-bottom:3.2mm}
-  .job:last-child{margin-bottom:0}
-  .job .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-  .job .role-n{font-size:9.6pt;font-weight:600;color:var(--ink)}
-  .job .yr{font-size:7.8pt;color:var(--gold);font-weight:500;white-space:nowrap;letter-spacing:.3px}
-  .job .org{font-size:8.5pt;color:var(--soft);font-style:italic;margin-bottom:2px}
-  .job p{font-size:8.3pt;color:var(--soft);line-height:1.4}
-  .job p strong{color:var(--ink);font-weight:500}
-
-  .award{font-size:8.4pt;color:var(--soft);padding:1.6px 0;line-height:1.38}
-  .award b{color:var(--ink);font-weight:600}
-
-  .edu{margin-bottom:3mm}
-  .edu .d{font-size:9.4pt;font-weight:600;line-height:1.15}
-  .edu .s{font-size:8.4pt;color:var(--soft);line-height:1.3}
-  .edu .m{font-size:8pt;color:var(--gold);font-weight:500;margin-top:1px}
-  .edu .th{font-size:7.8pt;color:var(--soft);font-style:italic;margin-top:2px;line-height:1.3}
-
-  .lang{margin-bottom:4px}
-  .lang .lt{display:flex;justify-content:space-between;font-size:8.6pt;margin-bottom:3px}
-  .lang .lt em{font-style:normal;color:var(--soft);font-size:7.6pt}
-  .lbar{height:3px;background:#e8e1d4;border-radius:9px;overflow:hidden}
-  .lbar span{display:block;height:100%;background:linear-gradient(90deg,#c9a96a,#b08d4f)}
-
-  .tags{display:flex;flex-wrap:wrap;gap:3px}
-  .tag{font-size:7.5pt;padding:2px 7px;border:1px solid var(--line);border-radius:99px;color:var(--soft);background:#fff}
-  .side .tag{background:#fff}
-  .sublabel{font-size:7pt;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);font-weight:600;margin:4px 0 3px}
-
-  .cert{font-size:8.2pt;color:var(--soft);padding:1.4px 0;display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line)}
-  .cert:last-child{border-bottom:none}
-  .cert b{color:var(--ink);font-weight:500}
-  .cert span{color:var(--gold);font-size:7.6pt;white-space:nowrap}
+  body{font-family:"Times New Roman",Times,"Noto Serif TC","PMingLiU",serif;color:#000;font-size:10.5pt;line-height:1.32;background:#fff}
+  .page{max-width:210mm;margin:0 auto;padding:14mm 16mm}
+  @media print{.page{padding:0}}
+  header{text-align:center;margin-bottom:8px}
+  h1{font-size:21pt;font-weight:700;letter-spacing:.5px;line-height:1.1}
+  .t1{font-style:italic;font-weight:700;font-size:11pt;margin-top:3px}
+  .t2{font-style:italic;font-size:10pt;margin-top:1px}
+  .c{font-size:9.6pt;margin-top:2px}
+  .auth{font-size:9.6pt;margin-top:3px}
+  a{color:inherit;text-decoration:none}
+  h2{font-size:10.5pt;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;border-bottom:1.3px solid #000;padding-bottom:1px;margin:10px 0 5px}
+  ul{margin:0 0 0 18px}
+  li{margin:1.5px 0}
+  .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .org{font-weight:700}
+  .role{font-style:italic}
+  .sub{font-style:italic;margin-top:2px}
+  .entry{margin-top:5px}
+  p.sk{margin:2px 0}
 </style>
 </head>
 <body>
-  <div class="head">
-    <div class="eyebrow">Operations Project Manager (OPM) Candidate</div>
-    <h1>Michelle Tran<span class="zh">陳氏清花</span></h1>
-    <div class="role">Project Coordinator, 1 year in AIoT projects · Cross-Functional Coordination</div>
-    <div class="contact">
-      <span><b>✉</b>thanhhoa.tran10062001@gmail.com</span>
-      <span><b>☎</b>+886 925 392 069</span>
-      <span><b>in</b>linkedin.com/in/hoa-tranthithanh</span>
-      <span><b>◎</b>michelle-tw.github.io/portfolio</span>
-      <span><b>◍</b>Tainan, Taiwan</span>
-    </div>
-    <div class="contact"><span><b>Work authorization</b>Taiwan ARC, post-graduation extension of stay (畢業延長居留): work-permit exempt (免申請工作許可) for full-time white-collar roles</span></div>
+<div class="page">
+  <header>
+    <h1>MICHELLE (HOA) TRAN</h1>
+    <div class="t1">Operations Project Manager (OPM) Candidate</div>
+    <div class="t2">Project Coordinator, 1 year in AIoT projects | Cross-Functional Coordination</div>
+    <div class="c">Tainan, Taiwan &nbsp;|&nbsp; +886 925 392 069 &nbsp;|&nbsp; <a href="mailto:thanhhoa.tran10062001@gmail.com">thanhhoa.tran10062001@gmail.com</a></div>
+    <div class="c"><a href="https://www.linkedin.com/in/hoa-tranthithanh/">linkedin.com/in/hoa-tranthithanh</a> &nbsp;|&nbsp; <a href="https://michelle-tw.github.io/portfolio/">michelle-tw.github.io/portfolio</a></div>
+    <div class="auth"><b>Work authorization:</b> Taiwan ARC, post-graduation extension of stay (畢業延長居留): work-permit exempt (免申請工作許可) for full-time white-collar (白領) roles</div>
+  </header>
+
+  <h2>Summary</h2>
+  <ul>
+    <li><b>Project coordination:</b> about 1 year managing cross-functional projects: planning, scheduling, task and resource allocation, risk tracking and progress reports to management.</li>
+    <li><b>Cross-department communication:</b> bridge between R&amp;D, suppliers, partners and customer sites; works in Vietnamese, English and Mandarin.</li>
+    <li><b>Manufacturing focus:</b> motivated to learn the NPI process (EVT, DVT, PVT) through mass production and grow into an Operations Project Manager (OPM).</li>
+    <li><b>Self-driven learner:</b> 10+ self-study certificates; adaptable, hands-on and open to travel and work at different sites.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="org">National Cheng Kung University (NCKU), 國際經營管理研究所 (IMBA)</span><span>Tainan, Taiwan</span></div>
+    <div class="row"><span class="role">Master of Business Administration (管理學碩士), International MBA</span><span>Feb 2024 – Jan 2026</span></div>
+    <ul>
+      <li>GPA 4.25/4.30, Top 10% Outstanding Student.</li>
+      <li>Relevant coursework: Production and Operations Management (A+), Strategic Management (A+), Organizational Development and Transformation (A+), International Negotiation and Communication (A+).</li>
+      <li>Thesis: Excellent Award, 19th TSC Thesis Award (top 9% of 1,021 entries); econometric analysis of 177,491 cross-border lending transactions.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="org">Tan Tao University</span><span>Long An, Vietnam</span></div>
+    <div class="row"><span class="role">Bachelor of International Business. GPA 3.82/4.00</span><span>2019 – 2023</span></div>
   </div>
 
-  <div class="body">
-    <!-- SIDEBAR -->
-    <div class="side">
-      <div class="blk">
-        <h2>Education</h2>
-        <div class="edu">
-          <div class="d serif">MBA, International MBA (IMBA)</div>
-          <div class="s">NCKU · 2024–2026</div>
-          <div class="m">GPA 4.25 / 4.30</div>
-          <div class="th">A+: Production &amp; Operations Mgmt, Strategic Mgmt</div>
-          <div class="th">Thesis: Excellent Award, 19th TSC Thesis Award (top 9%)</div>
-        </div>
-        <div class="edu">
-          <div class="d serif">Bachelor, International Business</div>
-          <div class="s">Tan Tao University · 2019–2023</div>
-          <div class="m">GPA 3.82 / 4.00</div>
-        </div>
-      </div>
-
-      <div class="blk">
-        <h2>Languages</h2>
-        <div class="lang"><div class="lt"><span>Vietnamese</span><em>Native</em></div><div class="lbar"><span style="width:100%"></span></div></div>
-        <div class="lang"><div class="lt"><span>English</span><em>TOEIC 915 · C1</em></div><div class="lbar"><span style="width:92%"></span></div></div>
-        <div class="lang"><div class="lt"><span>中文 Listening</span><em>B2</em></div><div class="lbar"><span style="width:80%"></span></div></div>
-        <div class="lang"><div class="lt"><span>中文 Reading</span><em>A2</em></div><div class="lbar"><span style="width:45%"></span></div></div>
-      </div>
-
-      <div class="blk">
-        <h2>Core Skills</h2>
-        <div class="tags">
-          <span class="tag">Project Planning</span><span class="tag">Scheduling</span>
-          <span class="tag">Resource Allocation</span><span class="tag">Risk Management</span>
-          <span class="tag">Stakeholder Mgmt</span><span class="tag">Cross-Dept Coordination</span>
-          <span class="tag">Management Reporting</span>
-          <span class="tag">Root Cause Analysis</span>
-          <span class="tag">Installation &amp; Acceptance</span><span class="tag">Agile / Scrum</span><span class="tag">Jira</span>
-        </div>
-        <div class="sublabel">Tools &amp; Data</div>
-        <div class="tags">
-          <span class="tag">Excel</span><span class="tag">Dashboards</span><span class="tag">Automation</span>
-          <span class="tag">Claude · ChatGPT · Gemini</span><span class="tag">React · Firebase · GitHub</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- MAIN -->
-    <div class="main">
-      <div class="blk">
-        <h2>Profile</h2>
-        <p class="summary">About <strong>1 year coordinating cross-functional projects</strong>: planning, scheduling, task and resource allocation, risk tracking and progress reports to management. Bridge between <strong>R&amp;D, suppliers, partners and customer sites</strong> in Vietnamese, English and Mandarin. Motivated to learn the <strong>NPI process (EVT, DVT, PVT)</strong> through mass production and grow into an Operations Project Manager. Hands-on, adaptable, open to travel and multi-site work.</p>
-      </div>
-
-      <div class="blk">
-        <h2>Experience</h2>
-        <div class="job">
-          <div class="t"><span class="role-n">Marketing &amp; AI Product Specialist (Project Coordinator)</span><span class="yr">Nov 2025 — Present</span></div>
-          <div class="org">J-Wisdom System Inc. · Government-funded AIoT health-kiosk project</div>
-          <p>Coordinated <strong>5 parties</strong> (internal R&amp;D, partner company, device supplier, university professors, elderly-care centers); built the plan and schedule, assigned tasks and kept a risk log. Followed testing and installation against SOP and checklist: <strong>14 AI health kiosks</strong> installed in Kaohsiung and Pingtung, staff trained on site. Found the root cause of a usage drop and raised usage from <strong>30% to 80%</strong>; report progress, risks and decisions to management; supporting scale-up to 50–60 kiosks.</p>
-          <p style="margin-top:3px">In-house AI SaaS: coordinated agile delivery of a face-scan health platform (requirements, acceptance testing, <strong>100+ merged PRs</strong>); led compliance for two products (<strong>27 Meta API permissions</strong>, App Store &amp; Google Play); grew AI customer-service SaaS from <strong>15 to 56 business accounts</strong> in 4 months with zero ad spend.</p>
-        </div>
-        <div class="job">
-          <div class="t"><span class="role-n">Freelance Project Lead — ProTrack</span><span class="yr">2026 — Present</span></div>
-          <div class="org">Client: 20-person Taiwanese SME</div>
-          <p>Scoped requirements and planned delivery of a web system replacing manual Excel logs and hand-sent messages, now in daily use. Standardized the request workflow with <strong>automatic LINE notifications</strong>, a quote-to-payment status pipeline, role-based access with audit trail and Excel timesheet reports.</p>
-        </div>
-        <div class="job">
-          <div class="t"><span class="role-n">Business Analyst Intern</span><span class="yr">May — Aug 2022</span></div>
-          <div class="org">TMA Solutions · mCare Remote Patient Monitoring</div>
-          <p>Supported a 10-person agile team reporting to the PM. Turned 10+ competitor analyses and 100+ user feedback items into <strong>5+ feature proposals, all built</strong>; wrote user stories and wireframes; reported <strong>30+ bugs, all fixed</strong> before release.</p>
-        </div>
-      </div>
-
-      <div class="blk">
-        <h2>Leadership &amp; Competitions</h2>
-        <div class="award"><b>Hult Prize Taiwan 2025</b> — Founder &amp; CEO; national finalist, <b>19 of 200+ teams</b>; led market research, business model and pitch.</div>
-        <div class="award"><b>L'Oréal Brandstorm Taiwan 2026</b> — team member representing NCKU in the national round (<b>152 teams</b>).</div>
-        <div class="award"><b>Tan Tao University</b> — Vice President, Student Council; President, Event Club (led 100+ students).</div>
-      </div>
-
-      <div class="blk">
-        <h2>Certifications</h2>
-        <div class="cert"><b>Business Analyst (60h)</b><span>K2S · 2022</span></div>
-        <div class="cert"><b>Data Analytics Essentials</b><span>IBM · 2023</span></div>
-        <div class="cert"><b>Python for Everybody</b><span>U. Michigan · 2023</span></div>
-        <div class="cert"><b>Financial Markets (honors)</b><span>Yale · 2023</span></div>
-        <div class="cert"><b>Brand Management</b><span>LBS · 2023</span></div>
-        <div class="cert"><b>Next: PMP training</b><span>in progress</span></div>
-      </div>
-    </div>
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row"><span class="org">J-Wisdom System Inc.</span><span>Tainan, Taiwan</span></div>
+    <div class="row"><span class="role">Marketing &amp; AI Product Specialist (Project Coordinator)</span><span>Nov 2025 – Present</span></div>
+    <div class="sub">Government-funded AIoT health-kiosk project (with a partner company and a university)</div>
+    <ul>
+      <li>Coordinated 5 parties across the project: internal developers and R&amp;D, the partner company, the device supplier, university professors and elderly-care center managers.</li>
+      <li>Built the project plan and schedule, assigned tasks and followed up so every party delivered on time; kept a risk log for issues and dependencies.</li>
+      <li>Followed up testing and on-site installation against the SOP and checklist; installed 14 AI health kiosks at long-term care centers in Kaohsiung and Pingtung and trained staff on site.</li>
+      <li>Monitored daily usage data per center; when usage dropped after installation, found the root cause (only managers had been trained) and proposed on-site guidance sessions for seniors, raising the usage rate from 30% to 80% (20–30 scans per day per center).</li>
+      <li>Hosted regular progress meetings with internal teams and partners; prepared progress reports and presentations for management (scorecards, risks, decisions needed) and followed up on action items; supporting the scale-up plan to 50–60 kiosks.</li>
+    </ul>
+    <div class="sub">Company AI SaaS products (in-house)</div>
+    <ul>
+      <li>Coordinated agile delivery of a face-scan health platform for pharmacy retail: wrote requirements, ran acceptance testing and tracked 100+ merged pull requests across login, checkout and biometric scan flows.</li>
+      <li>Led platform compliance for two AI SaaS products: 27 Meta API permissions approved across multiple review rounds, plus App Store and Google Play releases.</li>
+      <li>Grew the AI customer-service SaaS from 15 to 56 business accounts in 4 months (Aug–Nov 2026) with zero ad spend by adding a knowledge-base feature and simplifying onboarding.</li>
+      <li>Improved internal workflows with automation: built a task board that routes work to specialized AI agents with human review, and taught a 2-day applied AI workshop for 80 students.</li>
+    </ul>
   </div>
+  <div class="entry">
+    <div class="row"><span class="org">ProTrack – Freelance Project (Project &amp; Time-Tracking System)</span><span>Tainan, Taiwan</span></div>
+    <div class="row"><span class="role">Freelance Project Lead, client: 20-person Taiwanese SME</span><span>2026 – Present</span></div>
+    <ul>
+      <li>Scoped requirements with the client and planned delivery of a web system that replaced manual Excel logs and hand-sent messages; in daily use.</li>
+      <li>Standardized the request workflow: every request submitted in the app triggers an automatic LINE notification; added a quote-to-payment status pipeline, role-based access with audit trail and Excel timesheet reports for management.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="org">TMA Solutions (TMA Innovation)</span><span>Ho Chi Minh City, Vietnam</span></div>
+    <div class="row"><span class="role">Business Analyst Intern, mCare Remote Patient Monitoring</span><span>May 2022 – Aug 2022</span></div>
+    <ul>
+      <li>Supported a 10-person agile team (developers, QA, design), reporting to the project manager, on a remote patient monitoring platform connecting smartwatches and home medical devices to doctors.</li>
+      <li>Turned 10+ competitor analyses and 100+ user feedback items into 5+ feature proposals, all built; wrote user stories and wireframes and reported 30+ bugs, all fixed before release.</li>
+    </ul>
+  </div>
+
+  <h2>Certifications &amp; Self-Learning</h2>
+  <ul>
+    <li><b>Data Analytics Essentials</b>, IBM (Credly badge), 2023; <b>Programming for Everybody (Python)</b>, University of Michigan, 2023</li>
+    <li><b>Leadership and Disruption</b>, FIA Business School, 2021; <b>Financial Markets</b> (with honors), Yale University, 2023; <b>Brand Management</b>, London Business School, 2023</li>
+    <li><b>Mandarin self-study:</b> Learning Chinese: Start From Scratch and Intermediate Chinese, National Taiwan University, 2023; TOCFL 2026: Listening B2 (570/700), Reading A2 (465/700)</li>
+    <li><b>Professional Business Analyst Course</b> (60-hour training and exam), K2S Resource Software Solution, 2022</li>
+    <li><b>TOEIC Listening &amp; Reading: 915</b> (ETS, 2022)</li>
+    <li><b>Next:</b> project management training toward the PMP certification</li>
+  </ul>
+
+  <h2>Skills &amp; Languages</h2>
+  <p class="sk"><b>Core competencies:</b> Project Planning &amp; Execution • Schedule &amp; Timeline Management • Resource Allocation • Risk Management • Cross-Departmental Coordination • Stakeholder Management • Requirements Analysis • Progress Monitoring &amp; Management Reporting • Meeting Facilitation • Issue Resolution &amp; Root Cause Analysis • SOP &amp; Project Documentation • Installation &amp; Acceptance Testing • Process Improvement &amp; Automation • Agile/Scrum • Jira</p>
+  <p class="sk"><b>Tools and data:</b> Excel, data analysis, dashboards, process automation, AI tools (Claude, ChatGPT, Gemini), React, Firebase, GitHub</p>
+  <p class="sk"><b>Languages:</b> Vietnamese (native); English (TOEIC 915, EF SET C1); Mandarin (TOCFL 2026: Listening 570/700, Level 4, CEFR B2; Reading 465/700, Level 2, CEFR A2)</p>
+
+  <h2>Leadership &amp; Competitions</h2>
+  <ul>
+    <li><b>Hult Prize Taiwan 2025</b>, Founder &amp; CEO (Sep 2024 – Apr 2025): national finalist, 19 of 200+ teams; led market research, business model and investor pitch.</li>
+    <li><b>L'Oréal Brandstorm Taiwan 2026</b>, team member (Jan 2026): represented NCKU in the national round (152 teams).</li>
+    <li><b>Tan Tao University</b>, Vice President, Student Council; President, Event Organization Club (2019 – 2023): led 100+ students to plan and run large-scale events.</li>
+  </ul>
+</div>
 </body>
 </html>
