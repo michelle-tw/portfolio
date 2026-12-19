@@ -15,12 +15,14 @@ In this repo: **Settings → Pages → Source: `main` branch / root** → the si
 
 ## Sections
 
-- **Hero** — intro, positioning, key stats
-- **My Story** — narrative + language proficiency
-- **The Journey** — chronological timeline (Vietnam → TMA Solutions → NCKU IMBA → Hult Prize → J-Wisdom AIoT project & AI SaaS → L'Oréal Brandstorm → ProTrack)
-- **Expertise & Recognition** — skills, AI & tech, education, certifications
-- **Video Showcase** — embedded pitch/project videos
-- **Contact** — email, LinkedIn, GitHub, 104
+- **Hero** — positioning (OPM candidate), key impact numbers
+- **My Story** — short profile, work authorization, language proficiency
+- **Selected Projects** — case studies: AIoT Health-Kiosk Project, ProTrack, Company AI SaaS Products (Chat AI & AutoGrowth), mCare Remote Patient Monitoring — each with context, how it was managed, diagrams and results
+- **How I Manage Projects** — skills per stage (plan, coordinate, execute, monitor, report) with evidence
+- **Expertise & Recognition** — skills, education, certifications, press
+- **Leadership & Competitions** — Hult Prize, L'Oréal Brandstorm, Tan Tao University
+- **Video Showcase** — embedded pitch videos
+- **Contact** — email, phone, LINE, LinkedIn, GitHub, CV, 104
 
 ## Contact
 
