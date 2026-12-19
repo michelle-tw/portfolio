@@ -16,7 +16,7 @@ In this repo: **Settings → Pages → Source: `main` branch / root** → the si
 ## Sections
 
 - **Hero** — positioning (OPM candidate), key impact numbers
-- **My Story** — short profile, work authorization, language proficiency
+- **Summary** — short profile, work authorization, language proficiency
 - **Selected Projects** — case studies: AIoT Health-Kiosk Project, ProTrack, Company AI SaaS Products (Chat AI & AutoGrowth), mCare Remote Patient Monitoring — each with context, how it was managed, diagrams and results
 - **How I Manage Projects** — skills per stage (plan, coordinate, execute, monitor, report) with evidence
 - **Expertise & Recognition** — skills, education, certifications, press
