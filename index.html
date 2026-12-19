@@ -254,6 +254,15 @@
   .ws p{font-size:.9rem;color:var(--ink-soft);line-height:1.55}
   .case .pills{margin-top:24px}
 
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:30px}
+  .cy{position:relative;background:#fcfaf6;border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px}
+  .cy .cn{width:28px;height:28px;border-radius:50%;background:var(--dark);color:var(--gold-soft);font-family:var(--serif);display:flex;align-items:center;justify-content:center;font-size:.95rem;margin-bottom:10px}
+  .cy b{display:block;font-size:.9rem;font-weight:600;color:var(--ink);margin-bottom:4px}
+  .cy p{font-size:.84rem;color:var(--ink-soft);line-height:1.5}
+  .cy.loop{border-style:dashed;border-color:var(--gold-soft)}
+  @media(max-width:860px){.cycle{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.cycle{grid-template-columns:1fr}}
+
   /* HOW I MANAGE */
   .pm-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
   .pm{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 20px;position:relative}
@@ -547,14 +556,26 @@
           <a href="https://www.auto-growth.app/vn/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>AutoGrowth</a>
         </div>
       </div>
-      <p class="case-ctx"><span data-en><b>Context:</b> alongside the AIoT project, I coordinate delivery, compliance and growth for the company's AI SaaS products.</span><span data-zh><b>背景：</b>在 AIoT 專案之外，我同時負責公司 AI SaaS 產品的交付協調、平台合規與成長。</span></p>
+      <p class="case-ctx"><span data-en><b>Context:</b> I work across the full product cycle of the company's two AI SaaS products, Chat AI and AutoGrowth — from market research to launch and growth.</span><span data-zh><b>背景：</b>我參與公司兩款 AI SaaS 產品 Chat AI 與 AutoGrowth 的完整產品週期——從市場研究到上市與成長。</span></p>
+      <div class="blk-lbl"><span data-en>The product cycle I run</span><span data-zh>我負責的產品週期</span></div>
+      <div class="cycle">
+        <div class="cy"><div class="cn">1</div><b><span data-en>Market research</span><span data-zh>市場研究</span></b><p><span data-en>Researched local user pain points and competitors' pricing, features and positioning.</span><span data-zh>研究在地用戶痛點，以及競品的定價、功能與定位。</span></p></div>
+        <div class="cy"><div class="cn">2</div><b><span data-en>Insights to features</span><span data-zh>從洞察到功能</span></b><p><span data-en>Matched product ideas against research insights to decide which features to build.</span><span data-zh>以研究洞察篩選產品構想，決定要開發的功能。</span></p></div>
+        <div class="cy"><div class="cn">3</div><b><span data-en>Requirements</span><span data-zh>需求規格</span></b><p><span data-en>Wrote requirements and user flows for the R&amp;D team.</span><span data-zh>為研發團隊撰寫需求與使用流程。</span></p></div>
+        <div class="cy"><div class="cn">4</div><b><span data-en>Agile delivery</span><span data-zh>敏捷開發</span></b><p><span data-en>Followed sprint work with developers and tracked merged pull requests.</span><span data-zh>與開發人員追蹤 sprint 進度與已合併的 PR。</span></p></div>
+        <div class="cy"><div class="cn">5</div><b><span data-en>Testing</span><span data-zh>測試</span></b><p><span data-en>Ran acceptance testing on new features before each release.</span><span data-zh>每次上線前對新功能執行驗收測試。</span></p></div>
+        <div class="cy"><div class="cn">6</div><b><span data-en>Compliance &amp; release</span><span data-zh>合規與上架</span></b><p><span data-en>Handled Meta API reviews and App Store and Google Play releases.</span><span data-zh>負責 Meta API 審查，以及 App Store 與 Google Play 上架。</span></p></div>
+        <div class="cy"><div class="cn">7</div><b><span data-en>Marketing &amp; onboarding</span><span data-zh>行銷與導入</span></b><p><span data-en>Ran go-to-market activities and simplified onboarding for new business accounts.</span><span data-zh>執行上市推廣，並簡化新企業帳號的導入流程。</span></p></div>
+        <div class="cy loop"><div class="cn">8</div><b><span data-en>Measure &amp; iterate</span><span data-zh>衡量與迭代</span></b><p><span data-en>Tracked account growth and customer feedback, and fed the results into the next research round.</span><span data-zh>追蹤帳號成長與客戶回饋，作為下一輪研究的依據。</span></p></div>
+      </div>
+      <div class="blk-lbl"><span data-en>Results</span><span data-zh>成果</span></div>
       <div class="ws-grid">
         <div class="ws"><div class="wn">100+</div><div class="wt"><span data-en>Agile delivery</span><span data-zh>敏捷交付</span></div><p><span data-en>Merged pull requests tracked on a face-scan health platform for pharmacy retail (login, checkout, biometric scan). I wrote requirements and ran acceptance testing.</span><span data-zh>藥局零售臉部掃描健康平台（登入、結帳、生物辨識）追蹤的已合併 PR 數。我撰寫需求並執行驗收測試。</span></p></div>
         <div class="ws"><div class="wn">27</div><div class="wt"><span data-en>Platform compliance</span><span data-zh>平台合規</span></div><p><span data-en>Meta API permissions approved across multiple review rounds for two products, plus App Store and Google Play releases.</span><span data-zh>兩款產品經多輪審查取得的 Meta API 權限，並完成 App Store 與 Google Play 上架。</span></p></div>
         <div class="ws"><div class="wn">15→56</div><div class="wt"><span data-en>Growth in 4 months</span><span data-zh>4 個月成長</span></div><p><span data-en>Business accounts on the AI customer-service SaaS (Aug–Nov 2026), with zero ad spend, by adding a knowledge-base feature and simplifying onboarding.</span><span data-zh>AI 客服 SaaS 企業帳號數（2026.8–11），零廣告預算，靠新增知識庫功能與簡化導入流程達成。</span></p></div>
         <div class="ws"><div class="wn">80</div><div class="wt"><span data-en>Workflow automation</span><span data-zh>流程自動化</span></div><p><span data-en>Students trained in a 2-day applied AI workshop I taught; I also built a task board that routes work to AI agents with human review.</span><span data-zh>我講授兩天應用 AI 工作坊的學生人數；另建置將工作分派給 AI agent 並經人工審核的任務看板。</span></p></div>
       </div>
-      <div class="pills"><span class="pill">Agile / Scrum</span><span class="pill">Requirements</span><span class="pill">Acceptance Testing</span><span class="pill">Release Management</span><span class="pill">Platform Compliance</span><span class="pill">Process Automation</span></div>
+      <div class="pills"><span class="pill">Market Research</span><span class="pill">Competitive Analysis</span><span class="pill">Agile / Scrum</span><span class="pill">Requirements</span><span class="pill">Acceptance Testing</span><span class="pill">Go-to-Market</span><span class="pill">Release Management</span><span class="pill">Platform Compliance</span><span class="pill">Process Automation</span></div>
     </article>
 
     <!-- CASE 4: TMA -->
