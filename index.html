@@ -263,6 +263,13 @@
   @media(max-width:860px){.cycle{grid-template-columns:1fr 1fr}}
   @media(max-width:520px){.cycle{grid-template-columns:1fr}}
 
+  .plat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pl{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:10px;padding:18px 20px;background:#fcfaf6}
+  .pl img{width:34px;height:34px;flex:none;opacity:.85}
+  .pl b{display:block;font-size:.98rem;font-weight:600;color:var(--ink)}
+  .pl span{font-size:.82rem;color:var(--ink-soft)}
+  @media(max-width:860px){.plat{grid-template-columns:1fr}}
+
   /* HOW I MANAGE */
   .pm-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
   .pm{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 20px;position:relative}
@@ -568,12 +575,11 @@
         <div class="cy"><div class="cn">7</div><b><span data-en>Marketing &amp; onboarding</span><span data-zh>行銷與導入</span></b><p><span data-en>Ran go-to-market activities and simplified onboarding for new business accounts.</span><span data-zh>執行上市推廣，並簡化新企業帳號的導入流程。</span></p></div>
         <div class="cy loop"><div class="cn">8</div><b><span data-en>Measure &amp; iterate</span><span data-zh>衡量與迭代</span></b><p><span data-en>Tracked account growth and customer feedback, and fed the results into the next research round.</span><span data-zh>追蹤帳號成長與客戶回饋，作為下一輪研究的依據。</span></p></div>
       </div>
-      <div class="blk-lbl"><span data-en>Results</span><span data-zh>成果</span></div>
-      <div class="ws-grid">
-        <div class="ws"><div class="wn">100+</div><div class="wt"><span data-en>Agile delivery</span><span data-zh>敏捷交付</span></div><p><span data-en>Merged pull requests tracked on a face-scan health platform for pharmacy retail (login, checkout, biometric scan). I wrote requirements and ran acceptance testing.</span><span data-zh>藥局零售臉部掃描健康平台（登入、結帳、生物辨識）追蹤的已合併 PR 數。我撰寫需求並執行驗收測試。</span></p></div>
-        <div class="ws"><div class="wn">27</div><div class="wt"><span data-en>Platform compliance</span><span data-zh>平台合規</span></div><p><span data-en>Meta API permissions approved across multiple review rounds for two products, plus App Store and Google Play releases.</span><span data-zh>兩款產品經多輪審查取得的 Meta API 權限，並完成 App Store 與 Google Play 上架。</span></p></div>
-        <div class="ws"><div class="wn">15→56</div><div class="wt"><span data-en>Growth in 4 months</span><span data-zh>4 個月成長</span></div><p><span data-en>Business accounts on the AI customer-service SaaS (Aug–Nov 2026), with zero ad spend, by adding a knowledge-base feature and simplifying onboarding.</span><span data-zh>AI 客服 SaaS 企業帳號數（2026.8–11），零廣告預算，靠新增知識庫功能與簡化導入流程達成。</span></p></div>
-        <div class="ws"><div class="wn">80</div><div class="wt"><span data-en>Workflow automation</span><span data-zh>流程自動化</span></div><p><span data-en>Students trained in a 2-day applied AI workshop I taught; I also built a task board that routes work to AI agents with human review.</span><span data-zh>我講授兩天應用 AI 工作坊的學生人數；另建置將工作分派給 AI agent 並經人工審核的任務看板。</span></p></div>
+      <div class="blk-lbl"><span data-en>Platforms I have handled reviews and releases on</span><span data-zh>曾負責審查與上架的平台</span></div>
+      <div class="plat">
+        <div class="pl"><img src="logos/meta.svg" alt="" /><div><b>Meta</b><span><span data-en>API permission reviews</span><span data-zh>API 權限審查</span></span></div></div>
+        <div class="pl"><img src="logos/appstore.svg" alt="" /><div><b>App Store</b><span><span data-en>App review &amp; release</span><span data-zh>審核與上架</span></span></div></div>
+        <div class="pl"><img src="logos/googleplay.svg" alt="" /><div><b>Google Play</b><span><span data-en>App review &amp; release</span><span data-zh>審核與上架</span></span></div></div>
       </div>
       <div class="pills"><span class="pill">Market Research</span><span class="pill">Competitive Analysis</span><span class="pill">Agile / Scrum</span><span class="pill">Requirements</span><span class="pill">Acceptance Testing</span><span class="pill">Go-to-Market</span><span class="pill">Release Management</span><span class="pill">Platform Compliance</span><span class="pill">Process Automation</span></div>
     </article>
@@ -627,7 +633,7 @@
     <div class="pm-grid">
       <div class="pm"><div class="pn">01</div><h4><span data-en>Plan</span><span data-zh>規劃</span></h4><div class="sk"><span data-en>Project planning · Scheduling · Resource allocation · Risk management</span><span data-zh>專案規劃 · 時程管理 · 資源分配 · 風險管理</span></div><div class="ev"><span data-en><b>Face AI:</b> plan, schedule and risk log for 5 parties. <b>ProTrack:</b> scope and delivery plan.</span><span data-zh><b>Face AI：</b>5 方單位的計畫、時程與風險清單。<b>ProTrack：</b>需求範圍與交付計畫。</span></div></div>
       <div class="pm"><div class="pn">02</div><h4><span data-en>Coordinate</span><span data-zh>協調</span></h4><div class="sk"><span data-en>Stakeholder management · Cross-department coordination · Meeting facilitation · 中·EN·VI</span><span data-zh>利害關係人管理 · 跨部門協調 · 會議主持 · 中·英·越</span></div><div class="ev"><span data-en><b>Face AI:</b> R&amp;D, partner, supplier, university, care centers. <b>TMA:</b> 10-person agile team.</span><span data-zh><b>Face AI：</b>研發、夥伴、供應商、大學、長照中心。<b>TMA：</b>10 人敏捷團隊。</span></div></div>
-      <div class="pm"><div class="pn">03</div><h4><span data-en>Execute</span><span data-zh>執行</span></h4><div class="sk"><span data-en>SOP &amp; documentation · Installation &amp; acceptance testing · Agile/Scrum · Jira</span><span data-zh>SOP 與文件 · 安裝與驗收測試 · 敏捷開發 · Jira</span></div><div class="ev"><span data-en><b>Face AI:</b> 14 kiosks installed per SOP. <b>SaaS:</b> acceptance testing on 100+ PRs.</span><span data-zh><b>Face AI：</b>依 SOP 安裝 14 台。<b>SaaS：</b>100+ PR 驗收測試。</span></div></div>
+      <div class="pm"><div class="pn">03</div><h4><span data-en>Execute</span><span data-zh>執行</span></h4><div class="sk"><span data-en>SOP &amp; documentation · Installation &amp; acceptance testing · Agile/Scrum · Jira</span><span data-zh>SOP 與文件 · 安裝與驗收測試 · 敏捷開發 · Jira</span></div><div class="ev"><span data-en><b>Face AI:</b> 14 kiosks installed per SOP. <b>SaaS:</b> acceptance testing before each release.</span><span data-zh><b>Face AI：</b>依 SOP 安裝 14 台。<b>SaaS：</b>每次上線前的驗收測試。</span></div></div>
       <div class="pm"><div class="pn">04</div><h4><span data-en>Monitor &amp; Solve</span><span data-zh>監控與解決</span></h4><div class="sk"><span data-en>Progress monitoring · Data analysis · Root cause analysis · Issue resolution</span><span data-zh>進度監控 · 數據分析 · 根本原因分析 · 問題解決</span></div><div class="ev"><span data-en><b>Face AI:</b> usage data → root cause → 30% to 80%.</span><span data-zh><b>Face AI：</b>使用數據 → 根本原因 → 30% 提升至 80%。</span></div></div>
       <div class="pm"><div class="pn">05</div><h4><span data-en>Report &amp; Improve</span><span data-zh>報告與改善</span></h4><div class="sk"><span data-en>Management reporting · Process improvement · Automation</span><span data-zh>管理報告 · 流程改善 · 自動化</span></div><div class="ev"><span data-en><b>Face AI:</b> scorecards for management. <b>ProTrack:</b> auto LINE alerts. <b>SaaS:</b> AI-agent task board.</span><span data-zh><b>Face AI：</b>管理層計分卡。<b>ProTrack：</b>LINE 自動通知。<b>SaaS：</b>AI agent 任務看板。</span></div></div>
     </div>
