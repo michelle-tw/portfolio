@@ -1,6 +1,6 @@
 # Michelle Tran · 陳氏清花 — Portfolio
 
-Personal portfolio website of **Michelle Tran (陳氏清花)** — International Marketing & Sales · AI Product Practitioner. NCKU IMBA. Bridging Vietnam and international markets.
+Personal portfolio website of **Michelle Tran (陳氏清花)** — Operations Project Manager (OPM) candidate · Project Coordinator with 1 year in AIoT projects · NCKU IMBA · Trilingual (中·EN·VI).
 
 A single-page, bilingual (**English ⇄ 繁體中文**) site with a storytelling journey timeline, built as a static `index.html` (no build step).
 
@@ -17,7 +17,7 @@ In this repo: **Settings → Pages → Source: `main` branch / root** → the si
 
 - **Hero** — intro, positioning, key stats
 - **My Story** — narrative + language proficiency
-- **The Journey** — chronological timeline (Vietnam → Taiwan → entrepreneurship → career → global competitions → building with AI)
+- **The Journey** — chronological timeline (Vietnam → TMA Solutions → NCKU IMBA → Hult Prize → J-Wisdom AIoT project & AI SaaS → L'Oréal Brandstorm → ProTrack)
 - **Expertise & Recognition** — skills, AI & tech, education, certifications
 - **Video Showcase** — embedded pitch/project videos
 - **Contact** — email, LinkedIn, GitHub, 104
