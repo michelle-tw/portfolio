@@ -270,6 +270,11 @@
   .pl span{font-size:.82rem;color:var(--ink-soft)}
   @media(max-width:860px){.plat{grid-template-columns:1fr}}
 
+  .case-photo{margin:0 0 30px}
+  .case-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 45%;border-radius:10px;border:1px solid var(--line)}
+  .case-photo figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:10px;display:flex;align-items:center;gap:8px}
+  .case-photo figcaption::before{content:"";width:18px;height:1px;background:var(--gold)}
+
   /* HOW I MANAGE */
   .pm-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
   .pm{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px 20px;position:relative}
@@ -449,6 +454,10 @@
         </div>
       </div>
       <p class="case-ctx"><span data-en><b>Context:</b> a government-funded project, run with a partner company and a university, to deploy AI health kiosks at long-term care centers for seniors.</span><span data-zh><b>背景：</b>與合作公司及大學共同執行的政府補助專案，於長照中心導入 AI 健康站，服務長者。</span></p>
+      <figure class="case-photo">
+        <img src="faceai-onsite.jpg" alt="Face AI health kiosk session with a senior at a long-term care center" loading="lazy" />
+        <figcaption><span data-en>On-site session with a senior at a long-term care center.</span><span data-zh>於長照中心現場協助長者使用健康站。</span></figcaption>
+      </figure>
       <div class="kpis">
         <div class="kpi"><div class="n">5</div><div class="t"><span data-en>Parties coordinated</span><span data-zh>協調單位</span></div></div>
         <div class="kpi"><div class="n">14</div><div class="t"><span data-en>AI kiosks installed</span><span data-zh>AI 健康站安裝</span></div></div>
