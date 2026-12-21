@@ -304,10 +304,10 @@
   .pl em{font-style:normal;color:var(--muted);font-size:.95rem}
 
   .marquee{margin:40px calc(-1 * clamp(20px,4vw,48px)) 0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-  .mq-track{display:flex;gap:28px;width:max-content;padding:0 14px 8px;animation:mq 70s linear infinite}
-  .marquee:hover .mq-track,.marquee:focus-within .mq-track{animation-play-state:paused}
+  .mq-track{display:flex;gap:28px;width:max-content;padding:0 14px 8px;will-change:transform}
+  .mq-wrap{position:relative}
+  .mq-nav{position:absolute;left:-22px;right:-22px;top:calc(50% + 20px);display:flex;justify-content:space-between;z-index:5;pointer-events:none}
   .mq-item{flex:none;width:340px;aspect-ratio:4/3;margin-top:38px}
-  @keyframes mq{to{transform:translateX(calc(-50% - 14px))}}
 
   .fa-intro{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
   .partners{display:flex;flex-direction:column;gap:10px}
@@ -356,7 +356,6 @@
   button.mq-item:hover{transform:translateY(-4px)}
   button.mq-item.is-picked{box-shadow:0 0 0 4px var(--ink)}
   .mq-item .folder-tab svg{width:12px;height:12px}
-  .marquee.paused .mq-track{animation-play-state:paused}
   .ev-panel{--on-blue:var(--ink);--on-blue-soft:var(--muted);position:relative;margin-top:18px;padding:clamp(22px,3vw,34px);border-radius:var(--r-md);background:#fff;color:var(--ink);border:1.5px solid var(--blue)}
   .ev-detail[hidden]{display:none}
   .ev-detail{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(20px,3vw,44px);align-items:start}
@@ -567,11 +566,11 @@
   .cf-card img{width:100%;height:100%;object-fit:contain;display:block;border-radius:6px}
   .cf-card.is-out{transform-origin:50% 50%;z-index:30;box-shadow:0 30px 60px -20px rgba(17,22,32,.55)}
   .cf-nav{position:absolute;left:-30px;right:-30px;top:60%;display:flex;justify-content:space-between;z-index:21;pointer-events:none}
-  .cf-nav button{pointer-events:auto}
-  .cf-nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--blue);box-shadow:0 0 0 1px var(--line);cursor:pointer;display:grid;place-items:center}
-  .cf-nav button:hover{background:var(--blue);color:#fff}
-  .cf-nav svg{width:18px;height:18px}
-  .cf-prev svg{transform:rotate(180deg)}
+  .cf-nav button,.mq-nav button{pointer-events:auto}
+  .cf-nav button,.mq-nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--blue);box-shadow:0 0 0 1px var(--line);cursor:pointer;display:grid;place-items:center}
+  .cf-nav button:hover,.mq-nav button:hover{background:var(--blue);color:#fff}
+  .cf-nav svg,.mq-nav svg{width:18px;height:18px}
+  .cf-prev svg,.mq-prev svg{transform:rotate(180deg)}
   .cert-list a.is-on{background:var(--blue)!important;box-shadow:0 0 0 2px var(--blue)!important}
   .cert-list a.is-on span{color:#fff!important}
   .cf-front{z-index:10;position:absolute;left:2%;right:2%;bottom:0;height:58%;border-radius:0 24px 28px 28px;background:color-mix(in srgb,var(--blue) 70%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 34px 50px -24px rgba(27,87,245,.6);display:flex;align-items:flex-end;padding:0 0 26px 30px}
@@ -819,8 +818,6 @@
     footer{margin-top:-30px}
   }
   @media (prefers-reduced-motion:reduce){
-    .mq-track{animation:none}
-    .marquee{overflow-x:auto}
     *,*::before,*::after{transition:none!important;animation:none!important}
     html{scroll-behavior:auto}
       }
@@ -1327,8 +1324,11 @@
       <p class="zh-par" aria-hidden="true">（里程碑）</p>
       <h2 class="wide">Milestones</h2>
     </div>
+    <div class="mq-wrap">
     <div class="marquee" role="region" aria-label="Milestones">
       <div class="mq-track"><button type="button" class="folder photo mq-item" data-ev="top10"><span class="folder-tab"><span data-zh>成大 IMBA 前 10%</span><span data-en>NCKU IMBA top 10%</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/imba-top10.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="mc"><span class="folder-tab"><span data-zh>IMBA 新生說明會主持</span><span data-en>MC, IMBA Orientation</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/mc-orientation.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="hult1"><span class="folder-tab"><span data-zh>Hult Prize 成大校內賽第三名</span><span data-en>Hult Prize NCKU 3rd place</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/hult-campus.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="hult2"><span class="folder-tab"><span data-zh>Hult Prize 台灣全國賽</span><span data-en>Hult Prize Taiwan finals</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/hult-national.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="thesis"><span class="folder-tab"><span data-zh>碩士論文口試</span><span data-en>Thesis defense</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/thesis-defense.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="grad"><span class="folder-tab"><span data-zh>成大 IMBA 畢業</span><span data-en>NCKU IMBA graduation</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/graduation-2025.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="loreal"><span class="folder-tab"><span data-zh>L&#39;Oréal Brandstorm 2026</span><span data-en>L&#39;Oréal Brandstorm 2026</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/loreal-2026.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="top10" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>成大 IMBA 前 10%</span><span data-en>NCKU IMBA top 10%</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/imba-top10.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="mc" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>IMBA 新生說明會主持</span><span data-en>MC, IMBA Orientation</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/mc-orientation.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="hult1" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>Hult Prize 成大校內賽第三名</span><span data-en>Hult Prize NCKU 3rd place</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/hult-campus.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="hult2" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>Hult Prize 台灣全國賽</span><span data-en>Hult Prize Taiwan finals</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/hult-national.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="thesis" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>碩士論文口試</span><span data-en>Thesis defense</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/thesis-defense.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="grad" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>成大 IMBA 畢業</span><span data-en>NCKU IMBA graduation</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/graduation-2025.jpg" alt="" width="900" height="675" loading="lazy" /></button><button type="button" class="folder photo mq-item" data-ev="loreal" aria-hidden="true" tabindex="-1"><span class="folder-tab"><span data-zh>L&#39;Oréal Brandstorm 2026</span><span data-en>L&#39;Oréal Brandstorm 2026</span><svg aria-hidden="true"><use href="#i-plus"/></svg></span><img src="img/events/loreal-2026.jpg" alt="" width="900" height="675" loading="lazy" /></button></div>
+    </div>
+    <div class="mq-nav"><button type="button" class="mq-prev" aria-label="Previous"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" class="mq-next" aria-label="Next"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
     </div>
     <div class="ev-panel" hidden>
       <button type="button" class="ev-close" aria-label="Close"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
@@ -1450,6 +1450,29 @@
     evp.querySelector('.ev-close').addEventListener('click',function(){evp.hidden=true; mq.classList.remove('paused'); evBtns.forEach(function(b){b.classList.remove('is-picked');});});
   }
 
+  // milestone strip: drifts on its own; arrows move it one photo at a time
+  (function(){
+    var wrap=document.querySelector('.mq-wrap'); if(!wrap) return;
+    var box=wrap.querySelector('.marquee'), track=box.querySelector('.mq-track'), items=track.children;
+    var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var off=0, last=0, hover=false, tween=null, SECS=70;
+    function loop(){ return items[items.length/2].offsetLeft-items[0].offsetLeft; }
+    function step(){ return items[1].offsetLeft-items[0].offsetLeft; }
+    function norm(){ var L=loop(); off=((off%L)+L)%L; }
+    function frame(t){
+      var dt=last?Math.min(t-last,64):0; last=t;
+      if(tween){ var k=Math.min((t-tween.t0)/450,1), ease=1-Math.pow(1-k,3); off=tween.from+(tween.to-tween.from)*ease; if(k===1){tween=null;} }
+      else if(!still&&!hover&&!box.classList.contains('paused')){ off+=loop()/SECS*dt/1000; }
+      norm(); track.style.transform='translateX('+(-off)+'px)';
+      requestAnimationFrame(frame);
+    }
+    function nudge(dir){ var sw=step(), base=tween?tween.to:off, to=(Math.round(base/sw)+dir)*sw; tween={from:off,to:to,t0:performance.now()}; if(to<0){off+=loop();tween.from+=loop();tween.to+=loop();} }
+    box.addEventListener('mouseenter',function(){hover=true;}); box.addEventListener('mouseleave',function(){hover=false;});
+    box.addEventListener('focusin',function(){hover=true;}); box.addEventListener('focusout',function(){hover=false;});
+    wrap.querySelector('.mq-prev').addEventListener('click',function(){nudge(-1);});
+    wrap.querySelector('.mq-next').addEventListener('click',function(){nudge(1);});
+    requestAnimationFrame(frame);
+  })();
 
   // fit each page to one screen
   var pgs=[].slice.call(document.querySelectorAll('.pg'));
