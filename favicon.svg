@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1c1b19"/>
-  <text x="50%" y="50%" dy=".07em" text-anchor="middle" dominant-baseline="middle"
-        font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="600"
-        letter-spacing="-1" fill="#b08d4f">MT</text>
+  <rect width="64" height="64" rx="16" fill="#1b57f5"/>
+  <g fill="#fff">
+    <path d="M9 47V17h6.2l4.8 8.6 4.8-8.6H31v30h-6V29.4L20 38l-5-8.6V47z"/>
+    <path d="M34 17h21v6h-7.5v24h-6V23H34z"/>
+  </g>
 </svg>
