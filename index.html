@@ -139,29 +139,32 @@
   /* catalog */
   .catalog .head{margin-bottom:22px}
   .cat-list{list-style:none;position:relative}
-  .cat-item{position:relative;margin-top:-.55rem}
-  .cat-item:first-child{margin-top:0}
-  .cat-link{position:relative;display:grid;grid-template-columns:3.2rem 1fr auto;align-items:center;gap:0 18px;text-decoration:none;background:var(--card);border-top:1.5px solid var(--line);padding:22px 14px 4px 6px;min-height:76px;overflow:hidden;border-radius:14px 14px 0 0;transition:background .45s var(--ease),padding .45s var(--ease),color .3s}
+  .cat-item{position:relative;margin-top:5px}
+  .cat-item:nth-child(2){z-index:1}.cat-item:nth-child(3){z-index:2}.cat-item:nth-child(4){z-index:3}.cat-item:nth-child(5){z-index:4}.cat-item:nth-child(6){z-index:5}
+  .cat-item:first-child{margin-top:30px}
+  .cat-link{position:relative;display:grid;grid-template-columns:3.2rem 1fr auto;align-items:center;gap:0 18px;text-decoration:none;background:var(--card);border-top:1.5px solid var(--line);padding:14px 14px 7px 6px;min-height:66px;overflow:visible;border-radius:14px 14px 0 0;transition:background .45s var(--ease),padding .45s var(--ease),color .3s}
   .cat-tag{position:absolute;top:-1px;font-size:.95rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--card);padding:3px 30px 3px 14px;border:1.5px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;transform:translateY(-100%);transition:background .45s var(--ease),color .3s,border-color .3s}
   .cat-item:nth-child(1) .cat-tag{left:22%}
-  .cat-item:nth-child(2) .cat-tag{left:6%}
-  .cat-item:nth-child(3) .cat-tag{left:44%}
-  .cat-item:nth-child(4) .cat-tag{left:72%}
-  .cat-item:nth-child(5) .cat-tag{left:30%}
-  .cat-item:nth-child(6) .cat-tag{left:56%}
+  .cat-item:nth-child(2) .cat-tag{left:58%}
+  .cat-item:nth-child(3) .cat-tag{left:84%}
+  .cat-item:nth-child(4) .cat-tag{left:78%}
+  .cat-item:nth-child(5) .cat-tag{left:42%}
+  .cat-item:nth-child(6) .cat-tag{left:66%}
   .cat-n{font-weight:700;color:var(--ghost);font-size:.95rem;align-self:center}
-  .cat-en{font-size:clamp(1.9rem,5.2vw,4.4rem);color:var(--ghost);white-space:nowrap;transition:color .3s}
+  .cat-en{font-size:clamp(1.9rem,4.6vw,3.9rem);color:var(--ghost);white-space:nowrap;transition:color .3s}
   .cat-zh{display:block;font-family:var(--zh);font-weight:700;font-size:clamp(1rem,1.8vw,1.35rem);color:transparent;max-height:0;overflow:hidden;transition:max-height .45s var(--ease),color .3s,margin .45s var(--ease)}
   .cat-chips{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;max-width:300px;font-size:1rem;color:var(--on-blue-soft);opacity:0;transition:opacity .3s}
   .cat-chips span{display:inline-flex;align-items:center;gap:7px}
   .cat-chips span::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
-  .cat-item.is-on{z-index:2}
+  .cat-item.is-on{z-index:9}
+  .cat-item.is-on + .cat-item{margin-top:32px;transition:margin .45s var(--ease)}
   .cat-item.is-on .cat-link{background:var(--blue);border-top-color:var(--blue);padding:30px 22px 30px 14px;border-radius:14px}
   .cat-item.is-on .cat-tag{background:var(--blue);color:var(--on-blue-soft);border-color:var(--blue)}
   .cat-item.is-on .cat-n,.cat-item.is-on .cat-en{color:var(--on-blue)}
   .cat-item.is-on .cat-zh{color:var(--on-blue);max-height:3rem;margin-top:10px}
   .cat-item.is-on .cat-chips{opacity:1}
-  .cat-item:not(.is-on) + .cat-item:not(.is-on) .cat-link{box-shadow:0 -10px 18px -16px rgba(17,22,32,.25)}
+  .cat-item:not(.is-on) .cat-link{box-shadow:0 -12px 20px -18px rgba(17,22,32,.35)}
+  .cat-item:not(.is-on) .cat-tag{box-shadow:0 -8px 14px -12px rgba(17,22,32,.3)}
 
   /* stats strip */
   .facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);margin:34px 0}
@@ -650,6 +653,8 @@
   @media (prefers-reduced-motion:reduce){.fa-belt,.fa-doc,.fa-bar::after{animation:none}}
   @media (max-width:899px){.factory{grid-template-columns:1fr}.fa-belt{display:none}}
 
+  #catalog .head{display:flex;align-items:center;justify-content:space-between;gap:24px}
+  #cat-title{margin-left:auto;text-align:right}
   /* 90-day plan */
   .plan{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:10px}
   .step{position:relative;padding:58px 20px 0 0}
@@ -868,7 +873,8 @@
     <a href="#face-ai"><span data-zh>代表專案</span><span data-en>Featured project</span></a>
     <a href="#projects"><span data-zh>其他專案</span><span data-en>Other projects</span></a>
     <a href="#skills"><span data-zh>技能</span><span data-en>Skills</span></a>
-    <a href="#awards"><span data-zh>學歷</span><span data-en>Awards</span></a>
+    <a href="#education"><span data-zh>學歷</span><span data-en>Education</span></a>
+    <a href="#awards"><span data-zh>獲獎</span><span data-en>Awards</span></a>
     <a href="#contact"><span data-zh>聯絡</span><span data-en>Contact</span></a>
   </nav>
   <div class="top-actions">
@@ -973,7 +979,8 @@
       <li class="cat-item is-on"><a class="cat-link" href="#face-ai"><span class="cat-tag">Program 2 →</span><span class="cat-n num">02</span><span><span class="cat-en wide">Featured project</span><span class="cat-zh">代表專案</span></span><span class="cat-chips"><span data-zh>政府補助</span><span data-en>Government-funded</span><span data-zh>AI 健康科技</span><span data-en>AI health tech</span><span data-zh>長者使用</span><span data-en>For elderly users</span></span></a></li>
       <li class="cat-item"><a class="cat-link" href="#projects"><span class="cat-tag">Program 3 →</span><span class="cat-n num">03</span><span><span class="cat-en wide">Other projects</span><span class="cat-zh">其他專案</span></span><span class="cat-chips num"><span>Chat AI</span><span>AutoGrowth</span><span>PANAVITA</span><span>ProTrack</span><span>mCare</span></span></a></li>
       <li class="cat-item"><a class="cat-link" href="#skills"><span class="cat-tag">Program 4 →</span><span class="cat-n num">04</span><span><span class="cat-en wide">Skills</span><span class="cat-zh">技能與工具</span></span><span class="cat-chips"><span data-zh>專案管理</span><span data-en>Project management</span><span data-zh>AI 與自動化</span><span data-en>AI and automation</span><span data-zh>開發與數據</span><span data-en>Build and data</span></span></a></li>
-      <li class="cat-item"><a class="cat-link" href="#awards"><span class="cat-tag">Program 5 →</span><span class="cat-n num">05</span><span><span class="cat-en wide">Awards</span><span class="cat-zh">學歷與獲獎</span></span><span class="cat-chips"><span data-zh>前 10%</span><span data-en>Top 10%</span><span>NCKU IMBA</span><span>Hult Prize</span><span>L'Oréal</span></span></a></li>
+      <li class="cat-item"><a class="cat-link" href="#education"><span class="cat-tag">Program 5 →</span><span class="cat-n num">05</span><span><span class="cat-en wide">Education</span><span class="cat-zh">學歷</span></span><span class="cat-chips"><span data-zh>國立成功大學 IMBA</span><span data-en>National Cheng Kung University (IMBA)</span><span>Tan Tao University</span></span></a></li>
+      <li class="cat-item"><a class="cat-link" href="#awards"><span class="cat-tag">Program 6 →</span><span class="cat-n num">06</span><span><span class="cat-en wide">Awards</span><span class="cat-zh">獲獎與證書</span></span><span class="cat-chips"><span>Hult Prize</span><span>L'Oréal Brandstorm</span><span data-zh>15 張證書</span><span data-en>15 certificates</span></span></a></li>
     </ol>
   </section>
 
@@ -1218,7 +1225,7 @@
 </div></div>
 <div class="pg"><div class="pg-in">
   <!-- 05 Awards -->
-  <section class="sheet" id="awards" aria-labelledby="aw-title">
+  <section class="sheet" id="education" aria-labelledby="aw-title">
     <div class="sheet-tab">05 <span data-zh>學歷</span><span data-en>Education</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
     <div class="rail num"><span data-zh>成大 IMBA 2024 – 2026</span><span data-en>NCKU IMBA 2024 – 2026</span><span data-zh>論文獎 前 9%</span><span data-en>Thesis award, top 9%</span><span data-zh>Tan Tao 大學 2019 – 2023</span><span data-en>Tan Tao University 2019 – 2023</span></div>
     <div class="head">
@@ -1228,7 +1235,7 @@
     <div class="edu-grid">
       <article class="edu-card">
         <figure class="folder photo edu-photo">
-          <div class="folder-tab"><span data-zh>碩士 2026</span><span data-en>MBA 2026</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="folder-tab"><span>IMBA 2026</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
           <img src="img/nhan-giai.jpg" alt="陳氏清花於第 19 屆崇越論文大賞領獎" width="1400" height="1050" style="object-position:50% 50%" />
         </figure>
         <p class="edu-when num">2024.2 – 2026.1</p>
@@ -1239,7 +1246,7 @@
       </article>
       <article class="edu-card">
         <figure class="folder photo edu-photo">
-          <div class="folder-tab"><span data-zh>學士 2023</span><span data-en>BA 2023</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="folder-tab"><span>IB 2023</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
           <img src="img/tantao-grad.jpg" alt="陳氏清花 Tan Tao 大學畢業" width="718" height="480" style="object-position:50% 30%" />
         </figure>
         <p class="edu-when num">2019 – 2023</p>
@@ -1252,8 +1259,8 @@
   </section>
 </div></div>
 <div class="pg"><div class="pg-in">
-  <section class="sheet" aria-labelledby="aw2-title">
-    <div class="sheet-tab">05 <span data-zh>獲獎與競賽</span><span data-en>Awards &amp; competitions</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
+  <section class="sheet" id="awards" aria-labelledby="aw2-title">
+    <div class="sheet-tab">06 <span data-zh>獲獎與競賽</span><span data-en>Awards &amp; competitions</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
     <div class="rail num"><span>NCKU IMBA</span><span>Hult Prize</span><span>L&#39;Oréal</span><span>Kenh14</span></div>
     <div class="head">
       <p class="zh-par" aria-hidden="true">（獲獎與競賽）</p>
@@ -1282,7 +1289,7 @@
 </div></div>
 <div class="pg"><div class="pg-in">
   <section class="sheet" aria-labelledby="ce-title">
-    <div class="sheet-tab">05 <span data-zh>證書</span><span data-en>Certificates</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
+    <div class="sheet-tab">06 <span data-zh>證書</span><span data-en>Certificates</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
     <div class="rail num"><span>TOEIC 915</span><span>TOCFL B2</span><span>NCKU MBA</span><span>Coursera</span></div>
     <div class="head">
       <p class="zh-par" aria-hidden="true">（證書）</p>
@@ -1317,7 +1324,7 @@
 </div></div>
 <div class="pg"><div class="pg-in">
   <section class="sheet" aria-label="Milestones">
-    <div class="sheet-tab">05 <span data-zh>里程碑</span><span data-en>Milestones</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
+    <div class="sheet-tab">06 <span data-zh>里程碑</span><span data-en>Milestones</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></div>
     <div class="rail num"><span>2024 – 2026</span><span>NCKU IMBA</span><span>Hult Prize</span><span>L&#39;Oréal</span></div>
     <div class="head">
       <p class="zh-par" aria-hidden="true">（里程碑）</p>
